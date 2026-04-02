@@ -1,0 +1,7 @@
+C:\Users\61ahm\source\repos\Hafta3_Odev\Hafta3_Odev\bin\Debug\Hafta3_Odev.exe.config
+C:\Users\61ahm\source\repos\Hafta3_Odev\Hafta3_Odev\bin\Debug\Hafta3_Odev.exe
+C:\Users\61ahm\source\repos\Hafta3_Odev\Hafta3_Odev\bin\Debug\Hafta3_Odev.pdb
+C:\Users\61ahm\source\repos\Hafta3_Odev\Hafta3_Odev\obj\Debug\Hafta3_Odev.csproj.AssemblyReference.cache
+C:\Users\61ahm\source\repos\Hafta3_Odev\Hafta3_Odev\obj\Debug\Hafta3_Odev.csproj.CoreCompileInputs.cache
+C:\Users\61ahm\source\repos\Hafta3_Odev\Hafta3_Odev\obj\Debug\Hafta3_Odev.exe
+C:\Users\61ahm\source\repos\Hafta3_Odev\Hafta3_Odev\obj\Debug\Hafta3_Odev.pdb
